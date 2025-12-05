@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+httpx
+python-dotenv
+asyncmy
+python-socketio
+python-jose[cryptography]
+passlib
+bcrypt==4.3.0
+aiohttp
+aiortc
+python-multipart
